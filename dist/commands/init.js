@@ -65,11 +65,11 @@ async function initProject() {
 function handleInitError(error) {
     if (error instanceof errors_1.TemplateNotFoundError) {
         console.log(chalk_1.default.red(`错误: ${error.message}`));
-        console.log(chalk_1.default.yellow('提示: 使用 aitool init 查看可用模板列表'));
+        console.log(chalk_1.default.yellow('提示: 使用 uniboot init 查看可用模板列表'));
     }
     else if (error instanceof errors_1.ConfigurationError) {
         console.log(chalk_1.default.red(`配置错误: ${error.message}`));
-        console.log(chalk_1.default.yellow('提示: 请尝试重新安装 aitool 工具'));
+        console.log(chalk_1.default.yellow('提示: 请尝试重新安装 uniboot 工具'));
     }
     else if (error instanceof errors_1.FileSystemError) {
         console.log(chalk_1.default.red(`文件系统错误: ${error.message}`));

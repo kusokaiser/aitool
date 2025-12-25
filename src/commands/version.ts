@@ -17,5 +17,5 @@ export function getVersion(): string {
  */
 export function showVersion(): void {
   const version = getVersion();
-  console.log(chalk.green(`aitool v${version}`));
+  console.log(chalk.green(`uniboot v${version}`));
 }

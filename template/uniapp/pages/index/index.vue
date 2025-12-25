@@ -2,7 +2,7 @@
   <view class="container">
     <view class="title">欢迎使用 UniApp</view>
     <view class="description">
-      这是一个使用 aitool 创建的 UniApp 项目模板
+      这是一个使用 uniboot 创建的 UniApp 项目模板
     </view>
     <button class="btn" @click="handleClick">开始使用</button>
   </view>

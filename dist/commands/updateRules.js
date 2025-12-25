@@ -83,7 +83,7 @@ async function updateRules() {
 function handleUpdateRulesError(error) {
     if (error instanceof errors_1.TemplateNotFoundError) {
         console.log(chalk_1.default.red(`错误: ${error.message}`));
-        console.log(chalk_1.default.yellow('提示: 使用 aitool updateRules 查看可用模板列表'));
+        console.log(chalk_1.default.yellow('提示: 使用 uniboot updateRules 查看可用模板列表'));
     }
     else if (error instanceof errors_1.RulesNotFoundError) {
         console.log(chalk_1.default.yellow(`提示: ${error.message}`));

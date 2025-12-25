@@ -1,10 +1,10 @@
 {
-  "name": "aitool",
+  "name": "uniboot",
   "version": "1.0.0",
-  "description": "A CLI tool for quickly initializing project templates",
+  "description": "A CLI tool for quickly initializing UniApp project templates",
   "main": "dist/index.js",
   "bin": {
-    "aitool": "dist/index.js"
+    "uniboot": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",

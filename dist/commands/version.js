@@ -55,6 +55,6 @@ function getVersion() {
  */
 function showVersion() {
     const version = getVersion();
-    console.log(chalk_1.default.green(`aitool v${version}`));
+    console.log(chalk_1.default.green(`uniboot v${version}`));
 }
 //# sourceMappingURL=version.js.map

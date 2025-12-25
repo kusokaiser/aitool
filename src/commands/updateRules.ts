@@ -103,7 +103,7 @@ export async function updateRules(): Promise<void> {
 function handleUpdateRulesError(error: unknown): void {
   if (error instanceof TemplateNotFoundError) {
     console.log(chalk.red(`错误: ${error.message}`));
-    console.log(chalk.yellow('提示: 使用 aitool updateRules 查看可用模板列表'));
+    console.log(chalk.yellow('提示: 使用 uniboot updateRules 查看可用模板列表'));
   } else if (error instanceof RulesNotFoundError) {
     console.log(chalk.yellow(`提示: ${error.message}`));
   } else if (error instanceof FileSystemError) {

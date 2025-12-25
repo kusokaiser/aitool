@@ -1,6 +1,6 @@
 # UniApp X 项目
 
-这是一个使用 `aitool` 创建的 UniApp X 扩展版项目，支持 TypeScript 和 Pinia 状态管理。
+这是一个使用 `uniboot` 创建的 UniApp X 扩展版项目，支持 TypeScript 和 Pinia 状态管理。
 
 ## 项目特性
 

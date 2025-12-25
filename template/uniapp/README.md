@@ -1,6 +1,6 @@
 # UniApp 项目
 
-这是一个使用 `aitool` 创建的 UniApp 跨平台应用项目。
+这是一个使用 `uniboot` 创建的 UniApp 跨平台应用项目。
 
 ## 项目结构
 

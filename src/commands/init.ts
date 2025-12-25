@@ -84,10 +84,10 @@ export async function initProject(): Promise<void> {
 function handleInitError(error: unknown): void {
   if (error instanceof TemplateNotFoundError) {
     console.log(chalk.red(`错误: ${error.message}`));
-    console.log(chalk.yellow('提示: 使用 aitool init 查看可用模板列表'));
+    console.log(chalk.yellow('提示: 使用 uniboot init 查看可用模板列表'));
   } else if (error instanceof ConfigurationError) {
     console.log(chalk.red(`配置错误: ${error.message}`));
-    console.log(chalk.yellow('提示: 请尝试重新安装 aitool 工具'));
+    console.log(chalk.yellow('提示: 请尝试重新安装 uniboot 工具'));
   } else if (error instanceof FileSystemError) {
     console.log(chalk.red(`文件系统错误: ${error.message}`));
     if (error.originalError) {
