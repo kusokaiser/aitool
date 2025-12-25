@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "description": "代码框架与语法要求",
+      "pattern": ".*",
+      "instructions": [
+        "必须基于 uni-app x 框架进行开发，参考官方文档：https://doc.dcloud.net.cn/uni-app-x/ ",
+        "业务组件代码必须优先使用 UTS 语法（文档：https://doc.dcloud.net.cn/uni-app-x/uts/）",
+        "工具类文件和非 UI 逻辑文件统一使用 TypeScript 编写",
+        "确保所有代码在安卓、iOS、小程序、鸿蒙应用多个平台均可运行"
+      ]
+    },
+    {
+      "description": "项目结构与模块化",
+      "pattern": ".*",
+      "instructions": [
+        "组件与工具方法应尽可能拆分，保持高内聚低耦合",
+        "单个文件长度不得超过 500 行，如超过必须进行合理拆分",
+        "公共逻辑必须提取到 utils 或 composables 目录，避免重复实现",
+        "UI 组件必须拆分为独立的可复用模块，避免大组件臃肿"
+      ]
+    },
+    {
+      "description": "代码风格与兼容性",
+      "pattern": ".*",
+      "instructions": [
+        "代码必须符合 TypeScript/UTS 严格模式",
+        "必须考虑跨端兼容性，不允许使用仅限单平台的 API，除非封装跨端适配层",
+        "禁止使用超过实验性范围的未文档化 API",
+        "必须保证多端运行一致性（UI、交互、数据逻辑）"
+      ]
+    },
+    {
+      "description": "提交代码时检查点",
+      "pattern": ".*",
+      "instructions": [
+        "确认新增代码文件行数 < 500 行",
+        "确认所有 UTS/TS 文件无未使用的 import",
+        "确认所有公共方法已抽取到工具模块",
+        "确认关键逻辑处已添加注释，注释语言必须为中文"
+      ]
+    }
+  ]
+}
